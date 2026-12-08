@@ -768,7 +768,7 @@ export default function App() {
               href="#accueil"
               className={`font-display text-lg font-bold tracking-tight text-[#2B1D14] whitespace-nowrap shrink-0 rounded-full px-1 ${focusRing}`}
             >
-              Amadou Sekou Halidou
+              Portfolio<span className="text-[#C84B16]">.</span>
             </a>
 
             <nav aria-label={t.navLabel} className="hidden lg:flex items-center gap-6 text-sm font-medium text-[#5C4738]">
