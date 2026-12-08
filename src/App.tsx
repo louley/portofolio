@@ -38,6 +38,8 @@ import {
 } from 'lucide-react';
 import heroImageUrl from './assets/images/idenitephoto.jpeg';
 import universityScreenshot from './assets/images/projet-universite.jpg';
+import nawodiScreenshot from './assets/images/projet-nawodi.jpg';
+import bankScreenshot from './assets/images/projet-banque.jpg';
 
 type Language = 'fr' | 'en';
 type Localized = Record<Language, string>;
@@ -252,6 +254,8 @@ const REPO_PROJECTS: RepoProject[] = [
     },
     tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
     accent: 'orange',
+    image: nawodiScreenshot,
+    demoUrl: 'https://www.nawodi.com/',
   },
   {
     repo: 'site-web-university',
@@ -268,13 +272,14 @@ const REPO_PROJECTS: RepoProject[] = [
   {
     repo: 'banque',
     title: { fr: 'Gestion bancaire', en: 'Bank management' },
-    kind: { fr: 'Application console', en: 'Console application' },
+    kind: { fr: 'Application console · projet en équipe de 5', en: 'Console application · team of 5' },
     desc: {
       fr: 'Gestion de comptes bancaires : création, modification, versements, retraits, virements, corbeille avec restauration et sauvegarde dans des fichiers.',
       en: 'Bank account management: create and edit accounts, deposits, withdrawals, transfers, a restorable recycle bin and file-based storage.',
     },
     tags: ['C++', 'POO'],
     accent: 'ochre',
+    image: bankScreenshot,
   },
 ];
 
@@ -301,7 +306,7 @@ const TRANSLATIONS = {
       closeMenu: 'Fermer le menu',
     },
     hero: {
-      role: 'Étudiant en Licence 3 · Informatique de Gestion',
+      role: 'Étudiant en informatique',
       location: 'Niamey, Niger',
       buildPrefix: 'Je crée des',
       words: ['sites internet', 'applications de gestion', 'boutiques en ligne', 'outils sur mesure'],
@@ -332,7 +337,7 @@ const TRANSLATIONS = {
       topicsLabel: 'Matières principales',
     },
     projects: {
-      kicker: '03. Réalisations',
+      kicker: '03. Quelques réalisations',
       title: 'Projets',
       subtitle: 'Application professionnelle et projets publiés sur GitHub',
       p1Org: "Ministère de l'Économie et des Finances",
@@ -392,7 +397,7 @@ const TRANSLATIONS = {
       closeMenu: 'Close menu',
     },
     hero: {
-      role: 'Third-year student · Business Computing',
+      role: 'Computer science student',
       location: 'Niamey, Niger',
       buildPrefix: 'I build',
       words: ['websites', 'management apps', 'online shops', 'custom tools'],
@@ -423,7 +428,7 @@ const TRANSLATIONS = {
       topicsLabel: 'Main subjects',
     },
     projects: {
-      kicker: '03. Work',
+      kicker: '03. Selected work',
       title: 'Projects',
       subtitle: 'A professional application and projects published on GitHub',
       p1Org: 'Ministry of Economy and Finance',
