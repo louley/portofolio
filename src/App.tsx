@@ -272,10 +272,10 @@ const REPO_PROJECTS: RepoProject[] = [
   {
     repo: 'banque',
     title: { fr: 'Gestion bancaire', en: 'Bank management' },
-    kind: { fr: 'Application console · projet en équipe de 5', en: 'Console application · team of 5' },
+    kind: { fr: "Application console · chef d'une équipe de 5", en: 'Console application · lead of a team of 5' },
     desc: {
-      fr: 'Gestion de comptes bancaires : création, modification, versements, retraits, virements, corbeille avec restauration et sauvegarde dans des fichiers.',
-      en: 'Bank account management: create and edit accounts, deposits, withdrawals, transfers, a restorable recycle bin and file-based storage.',
+      fr: "Gestion de comptes bancaires : création, modification, versements, retraits, virements, corbeille avec restauration et sauvegarde dans des fichiers. En tant que chef d'équipe, j'ai développé une partie des fonctionnalités et rassemblé le code de tous les membres pour livrer l'application complète.",
+      en: 'Bank account management: create and edit accounts, deposits, withdrawals, transfers, a restorable recycle bin and file-based storage. As team lead, I built part of the features and integrated every member’s code to deliver the complete application.',
     },
     tags: ['C++', 'POO'],
     accent: 'ochre',
